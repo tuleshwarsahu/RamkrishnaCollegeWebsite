@@ -1,0 +1,686 @@
+/* // Created by Om Shrivastava on 31-07-24  */
+
+.parentDiv {
+  display: flex;
+  width: 100vw;
+  /* justify-content: space-between; */
+  justify-content: center;
+  /**
+  Modified by - Ashish Dewangan on 25-08-2024
+  Reason - To align header content
+  */
+  /* justify-content: space-around; */
+  align-items: center;
+  /* margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right); */
+  /* margin-left: 50px;
+  margin-right: 50px; */
+  margin-left: 25px;
+  margin-right: 25px;
+  /**
+  End of modification by - Ashish Dewangan on 25-08-2024
+  Reason - To align header content
+  */
+  background-color: transparent;
+}
+.contactContainer {
+  display: flex;
+  gap: 20px;
+  /* padding-top: 2%; */
+  font-size: 14px;
+  /**
+  * Added by - Ashlekh on 13-01-2025
+  * Reason - To add background color in contact div
+  */
+  /* background-color: rgba(247, 245, 247, 0.9); */
+  padding-left: 0.5%;
+  padding-right: 0.5%;
+  border-radius: 5px;
+  /**
+   * End of code - Ashlekh on 13-01-2025
+   * Reason - To add background color in contact div
+   */
+}
+.socialSearchConbtainer {
+  display: flex;
+  /* justify-content: space-between; */
+  justify-content: flex-start;
+  padding: 2% 10px 10px 0px;
+}
+.circleContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.circle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /**
+   * Code changed by - Ashlekh on 26-08-2024
+   * Reason - To decrease social icons size
+   */
+  /* width: 30px;
+  height: 30px; */
+  width: 20px;
+  height: 20px;
+  /**
+   * End of code - Ashlekh on 26-08-2024
+   * Reason - To decrease social icons size
+   */
+  background-color: #fff;
+  color: #4867aa;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+.circle:hover {
+  /**
+  Modified by - Ashish Dewangan on 25-08-2024
+  Reason - To apply hover effect
+  */
+  /* background-color: #4867aa;
+  color: #fff; */
+  transform: scale(1.1, 1.1);
+  /**
+  End of modification by - Ashish Dewangan on 25-08-2024
+  Reason - To apply hover effect
+  */
+}
+
+.searchContainer {
+  position: relative;
+  /* Code changed by Jhamman on 14-09-2024
+  Reason - its size is more then search input*/
+  /* width: 300px; */
+  /* width: 280px; */
+  width: 300px;
+  /*End of code changed by Jhamman on 14-09-2024
+  Reason - its size is more then search input*/
+
+  /* Added by Jhamman on 14-09-2024
+  Reason - given margin from social media icons*/
+  margin-right: 20px;
+  /* End of addition by Jhamman on 14-09-2024
+  Reason - given margin from social media icons*/
+}
+
+.searchInput {
+  /* Code changed by Jhamman on 14-09-2024
+  Reason - to fix same size as search container*/
+  /* width: calc(100% - 35px); */
+  /* width: calc(100% - 15px); */
+  width: 93%;
+  /* End of changed by Jhamman on 14-09-2024
+  Reason - to fix same size as search container*/
+  /* padding: 5px; */
+  padding: 10px;
+  border: none;
+
+  /* Added by jhamman 0n 18-09-2024
+  reason - Added radius to the search box*/
+  border-radius: 50px;
+  /* En dof addition by jhamman 0n 18-09-2024
+  reason - Added radius to the search box*/
+
+  /*
+   Code changed by - Ashlekh on 26-08-2024
+   Reason - To apply border in box 
+   */
+  /* border-bottom: 1px solid #000; */
+  /* border: 1px solid #000; */
+  /*
+   End of code - Ashlekh on 26-08-2024
+   Reason - To apply border in box
+   */
+  outline: none;
+  font-size: 14px;
+  background-color: #fff;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s ease;
+}
+
+.searchButton {
+  position: absolute;
+  /* right: 5px; */
+
+  /* Modification by Jhamman on 14-09-2024
+  reason - to relocate search icon*/
+  /* right: 25px; */
+  right: 0px;
+  /* End of Modification by Jhamman on 14-09-2024
+  reason - to relocate search icon*/
+  /* top: 65%; */
+  /* transform: translateY(-50%); */
+  /* transform: translateY(-65%); */
+  /* border: 1px soid black; */
+  border: 0px;
+  border-radius: 0px 50px 50px 0px;
+  background-color: var(--main-header-background-color);
+  height: 100%;
+  /* background: none; */
+  cursor: pointer;
+  color: white;
+  width: 40px;
+  box-shadow: 0 0 5px var(--main-header-background-color);
+}
+
+.searchIcon {
+  transform: translateY(10%);
+  font-size: 17px;
+}
+.searchInput::placeholder {
+  font-size: 12px;
+}
+
+.searchResults {
+  position: absolute;
+  width: 274px;
+  border-radius: 2%;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  max-height: 200px;
+  overflow-y: auto;
+  font-size: 13px;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.searchResultItem {
+  padding: 8px;
+  border-bottom: 1px solid #ccc;
+}
+
+.searchResultItem:last-child {
+  border-bottom: none;
+}
+
+.evenSearchItem:hover {
+  background-color: rgb(235, 230, 230);
+  cursor: pointer;
+}
+
+.oddSearchItem:hover {
+  background-color: rgb(222, 243, 243);
+  cursor: pointer;
+}
+
+/**
+Modified by - Ashish Dewangan on 25-08-2024
+Reason - Arranged header items*/
+.logoContainer {
+  /*Modified by - Jhamman on 07-09-2024
+  Reason - create logo height global;*/
+  /* height: 8vh; */
+  height: var(--logo-height);
+  /*End of modification by - Jhamman on 07-09-2024
+  Reason - create logo height global;*/
+  width: auto;
+  justify-content: center;
+  align-items: center;
+
+  /* Commented by Jhamman on 05-09-2024
+  Reason - to align logo properly */
+  /* align-self: flex-start; */
+  /* End of commentation by Jhamman on 05-09-2024
+  Reason - to align logo properly */
+
+  /* height: 10vh; */
+}
+.headerLogoContainer{
+  height: 8vh;
+  width: 3.8vw;
+}
+.headerLogo {
+  height: 100%;
+  width: 100%;
+  /* padding: 7%; */
+  /* height: 12vh; */
+  /* padding-left: 30%; */
+  transition: transform 0.3s ease;
+}
+.headerLogo:hover{
+  transform: scale(1.2);
+}
+.contactSocialContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.downloadBrochure {
+  /* flex: 1 0 20%; */
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  border: 1px solid red;
+  background-color: #6495ed;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+  /* height: fit-content; */
+  width: fit-content;
+}
+.downloadBrochureButton {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  height: fit-content;
+  width: fit-content;
+}
+/**
+ * End of code - Ashlekh on 21-08-2024
+ * Reason - For styling of download button
+ */
+
+/**
+ Added by - Ashish Dewangan on 25-08-2024
+ Reason - To align header items
+ */
+
+/* Commented by Jhamman on 19-09-2024
+ Reason - globe removed*/
+/* .globeIcon {
+  height: 80px;
+} */
+
+/* Addition by Jhamman 0n 19-09-2024
+Reason - Added css on flag*/
+.countryFlagContainer {
+  display: flex;
+  align-self: flex-end;
+  transform: translateY(-6px);
+}
+
+.flagIcon {
+  margin-top: 4px;
+  height: 20px;
+  width: 30px;
+  /* margin: 5px; */
+}
+/* End of Addition by Jhamman 0n 19-09-2024
+Reason - Added css on flag*/
+
+/* .contactField1{
+  flex: 1 1 30%;
+}
+.contactField2{
+  flex: 1 1 30%;
+}
+.contactField3{
+  flex: 1 1 40%;
+} */
+/**
+ * Added by - Ashlekh on 28-12-2024
+ * Reason - To keep call icon and email icon in center
+ */
+.contactField1{
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+}
+.contactField3{
+  display: flex;
+  align-items: center;
+  column-gap: 4px;
+}
+/**
+ * End of code - Ashlekh on 28-12-2024
+ * Reason - To keep call icon and email icon in center
+ */
+.contactField2{
+  display: none;
+}
+/** 
+ * Added by - Ashlekh on 08-01-2025
+ * Reason - To add css
+ */
+.socialIconsAndContactDetailsContainer{
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+  /* padding-bottom: 1%; */
+}
+/**
+ * End of code - Ashlekh on 08-01-2025
+ * Reason - To add css
+ */
+
+/**
+ * Added by - Ashlekh on 10-01-2025
+ * Reason - To add css for social icons and country flag
+ */
+.socialIconsAndCountryFlag{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+/**
+ * End of code - Ashlekh on 10-01-2025
+ * Reason - To add css for social icons and country flag
+ */
+@media screen and (max-width: 1300px) {
+  .parentDiv {
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .parentDiv {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .circleContainer{
+    display: none;
+  }
+  .parentDiv{
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+@media screen and (max-width: 1040px) {
+  .titleOfContacts {
+    display: none;
+  }
+  .countryFlagContainer {
+    display: flex;
+    align-self: flex-end;
+    transform: translateY(-5px);
+  }
+}
+
+/**
+ End of addition by - Ashish Dewangan on 25-08-2024
+ Reason - To align header items
+ */
+
+@media screen and (max-width: 960px) {
+  /* Added by - Jhamman on 07-09-2024
+    Reason - create logo height global;*/
+  .logoContainer {
+    height: var(--logo-height);
+  }
+  /* End of addition by - Jhamman on 07-09-2024
+    Reason - create logo height global;*/
+
+  /* Commented by - Jhamman on 07-09-2024
+    Reason - create logo height global;*/
+  /* .logo {
+    height: 12vh;
+    height: 4vh;
+  } */
+  /* End of commentation by - Jhamman on 07-09-2024
+    Reason - create logo height global;*/
+
+  /* .contactSocialContainer {
+    display: none;
+  } */
+
+  /* Added by - Jhamman on 13-09-2024
+    Reason - remove title of contacts;*/
+  .titleOfContacts {
+    display: none;
+  }
+  /* End of addition by - Jhamman on 13-09-2024
+    Reason - remove title of contacts;*/
+}
+
+@media screen and (max-width: 800px) {
+  .contactContainer {
+    display: none;
+  }
+
+  .socialSearchConbtainer {
+    display: none;
+  }
+
+  .countryFlagContainer {
+    display: flex;
+    align-self: flex-end;
+    transform: translateY(0px);
+  }
+  .flagIcon {
+    margin-bottom: 0px;
+  }
+  .parentDiv{
+    margin-left: 40px;
+    margin-right: 40px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 42%;
+  }
+  .socialIconsAndContactDetailsContainer{
+    width: 0%;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  /**
+   * Added by - Ashlekh on 27-01-2025
+   * Reason - To add logo height
+   */
+  .logo{
+    height: 7vh;
+  }
+  /**
+   * End of code - Ashlekh on 27-01-2025
+   * Reason - To add logo height
+   */
+  /**
+ Added by - Ashish Dewangan on 25-08-2024
+ Reason - Styled globe icon
+ */
+
+  /* Commented by Jhamman on 19-09-2024
+ Reason - globe removed*/
+  /* .globeIcon {
+    /* height: 50px; */
+  /* height: var(--globe-height);
+  }  */
+  /* End of commentation by Jhamman on 19-09-2024
+ Reason - globe removed*/
+  /* End of commentation by Jhamman on 19-09-2024
+ Reason - globe removed*/
+
+  /*
+ End of addition by - Ashish Dewangan on 25-08-2024
+ Reason - Styled globe icon
+ */
+
+  /* Added by - Jhamman on 07-09-2024
+    Reason - create logo height global;*/
+  .logoContainer {
+    height: var(--logo-height);
+  }
+  /* End of addition by - Jhamman on 07-09-2024
+      Reason - create logo height global;*/
+
+  /* Commented by - Jhamman on 08-09-2024
+    Reason - no need;*/
+  /* .logo {
+    height: 13vh;
+    height: 4vh;
+
+    margin-left: -12%;
+    padding-top: 8px;
+  } */
+  /* End of commentation by - Jhamman on 08-09-2024
+    Reason - no need;*/
+
+  /* Added by Jhamman on 13-09-2024
+    Reason - to make top header responsive*/
+  .contactContainer {
+    /* display: none; */
+  }
+
+  .socialSearchConbtainer {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    /* Added by Jhamman on 14-09-2024
+    Reason - Remove padding from parent max width and add padding in bottom*/
+    padding: 0px;
+    /* padding-bottom: 5px; */
+    /* End of addition by Jhamman on 14-09-2024
+    Reason - Remove padding from parent max width and add padding in bottom*/
+  }
+
+  .searchContainer {
+    margin: 10px;
+  }
+  /* End of addition by Jhamman on 13-09-2024
+    Reason - to make top header responsive*/
+  .socialIconsAndContactDetailsContainer{
+    width: 100%;
+  }
+  .headerLogoContainer{
+    height: 5vh;
+    width: 10vw;
+  }
+}
+
+/* Commented by Jhamman on 14-09-2024
+Reason - No need*/
+/* Added by Jhamman on 13-09-2024
+Reason - Added css for max width 600px*/
+/* @media screen and (max-width: 600px) {
+  .contactSocialContainer {
+    display: none;
+  }
+} */
+/* End of addition by Jhamman on 13-09-2024
+Reason - Added css for max width 600px*/
+/* End of commentation by Jhamman on 14-09-2024
+Reason - No need*/
+
+/* Added by Jhamman on 14-09-2024
+    Reason - Added css for max width 550px*/
+@media screen and (max-width: 550px) {
+  .parentDiv {
+    margin-left: 10px;
+    margin-right: 10px;
+    /**
+     * Added by - Ashlekh on 27-01-2025
+     * Reason - To display logo in center in mobile view
+     */
+    display: flex;
+    justify-content: flex-end;
+    gap: 33%;
+    /**
+     * End of code - Ashlekh on 27-01-2025
+     * Reason - To display logo in center in mobile view
+     */
+  }
+  .searchContainer {
+    position: relative;
+    width: 220px;
+    margin-bottom: 5px;
+  }
+  .contactContainer {
+    display: none;
+  }
+
+  .searchInput {
+    /* width: calc(100% - 13px); */
+    width: 93%;
+    padding: 5px;
+    font-size: 12px;
+  }
+  .searchInput::placeholder {
+    font-size: 9px;
+  }
+
+  .searchButton {
+    right: 5px;
+    /* top: 60%; */
+    /* top: 50%; */
+    width: 25px;
+  }
+
+  .searchIcon {
+    font-size: 14px;
+  }
+}
+/* End of addition by Jhamman on 14-09-2024
+    Reason - Added css for max width 550px*/
+
+/* Added by Jhamman on 14-09-2024
+    Reason - Added css for max width 430px*/
+@media screen and (max-width: 430px) {
+  .searchContainer {
+    position: relative;
+    width: 190px;
+    margin: 5px 0px 5px 0px;
+  }
+
+  .flagIcon {
+    height: 15px;
+    width: 25px;
+    margin: 5px;
+    margin-bottom: 0px;
+  }
+
+  .searchInput {
+    /* width: calc(100% - 15px); */
+    width: 93%;
+
+    font-size: 10px;
+  }
+  .searchInput::placeholder {
+    font-size: 8px;
+  }
+
+  .searchButton {
+    /* right: 5px; */
+    top: 12%;
+    /* top: 75%; */
+    width: 20px;
+    height: 90%;
+  }
+
+  .searchIcon {
+    font-size: 12px;
+  }
+}
+/* End of addition by Jhamman on 13-09-2024
+    Reason - Added css for max width 430px*/
+
+/* Added by Jhamman on 14-09-2024
+    Reason - Added css for max width 350px*/
+@media screen and (max-width: 350px) {
+  .searchContainer {
+    position: relative;
+    width: 170px;
+    margin-bottom: 5px;
+  }
+
+  .searchInput {
+    /* width: calc(100% - 11px); */
+    /* padding: 4px; */
+    font-size: 10px;
+  }
+  .searchInput::placeholder {
+    font-size: 7px;
+  }
+
+  .searchButton {
+    /* right: 1px; */
+    /* top: 90%; */
+  }
+
+  .searchIcon {
+    font-size: 9px;
+  }
+}
+/* End of addition by Jhamman on 13-09-2024
+    Reason - Added css for max width 350px*/

@@ -1,0 +1,1126 @@
+/**
+* Created by - Ashish Dewangan on 08-07-2024
+* Reason - To have css file for home page
+*/
+.title {
+  font-size: var(--page-title-font-size);
+  color: var(--page-title-font-color);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  margin-bottom: var(--page-title-margin-bottom);
+}
+
+.content {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  margin-left: var(--page-content-margin-left);
+  margin-right: var(--page-content-margin-right);
+}
+
+.noContentFoundText {
+  margin-top: var(--page-content-not-found-margin-top);
+  margin-bottom: var(--page-content-not-found-margin-bottom);
+  font-size: var(--page-content-not-found-font-size);
+  color: var(--page-content-not-fount-font-color);
+  font-weight: var(--page-content-not-found-font-weight);
+  text-align: var(--page-content-not-found-text-align);
+}
+
+/* Added by Jhamman Lal Sahu on 30-08-2024
+  Reason - to apply css on loader*/
+.loaderContent {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+
+  /* Added by Jhamman on 01-09-2024
+  Reason - added css in loader */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  /* End of addition by Jhamman on 01-09-2024
+  Reason - added css in loader */
+}
+/* End of addition by Jhamman Lal Sahu on 30-08-2024
+    Reason - to apply css on loader*/
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Modified by - jhamman on 26-08-2024
+reason - need some enhancement */
+/* .banner_video {
+  margin-left: calc(var(--page-margin-left) * -1);
+  margin-top: calc((var(--page-margin-top) * 8 / 10) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  margin-bottom: var(--bottom-margin-between-contents);
+  object-fit: cover; */
+
+/* Modified by - Jhamman lal sahu on 26-08-2024
+  Reason - set height globaly */
+/* height: 70vh; */
+/* height: var(--banner-height); */
+/* End of modification by - Jhamman lal sahu on 26-08-2024
+  Reason - set height globaly */
+/* } */
+
+.banner_video {
+  /* margin-left: calc(var(--page-margin-left) * -1); */
+  margin-left: 0px;
+
+  /* Modified by Jhamman on 01-09-2024
+  Reason - start banner from below of main header */
+  /* margin-top: calc((var(--page-margin-top) * 4 / 10) * -1); */
+  /* margin-top: calc(var(--page-padding-top) * -1); */
+  margin-top: 0px;
+  /* End of modification by Jhamman on 01-09-2024
+  Reason - start banner from below of main header */
+
+  /* width: calc(100% + var(--page-margin-left) + var(--page-margin-right)); */
+  width: 100%;
+  object-fit: fill;
+  height: var(--banner-height);
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+/**
+ * Added by - Ashlekh on 30-12-2024
+ * Reason - To apply style in Home page banner & image Carousel
+ */
+.homePageBannerImageAndVideo {
+  /* margin-left: calc(var(--page-margin-left) * -1); */
+  margin-left: calc(var(--page-margin-left) * -1);
+  margin-top: calc(var(--page-padding-top) * -1);
+  /* margin-top: calc( -15px - calc( var( --top-header-height ) + var( --main-header-height ) ) ); */
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  padding-top: var(--page-padding-top);
+}
+/**
+ * End of code - Ashlekh on 30-12-2024
+ * Reason - To apply style in Home page banner & image Carousel
+ */
+
+/* End of modification by - jhamman on 26-08-2024
+reason - need some enhancement */
+
+/**
+Added by - Ashish Dewangan on 11-08-2024
+Reason - To style item types section
+*/
+
+.itemTypesSection {
+  position: relative;
+  /* margin-left: 0; */
+  /* margin-bottom: var(--bottom-margin-between-contents); */
+
+  /* Commented by Jhamman on 15-09-2024
+  Reason - Render the product list below of  banner*/
+  /* margin-top: calc(
+    calc(
+        var(--bottom-margin-between-contents) +
+          var(--bottom-margin-between-contents)
+      ) * -1
+  ); */
+  /* End of commentation by Jhamman on 15-09-2024
+  Reason - Render the product list below of  banner*/
+
+  width: 100%;
+}
+
+/* Added by Jhamman on 25-09-2024
+Reason - some changes in frontend*/
+.productList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--bottom-margin-between-contents);
+  width: 130px;
+}
+
+.productListLink {
+  display: block;
+  text-decoration: none;
+}
+
+.itemType {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  /* gap: 15px; */
+  /* font-size: 15px; */
+  color: white;
+  width: 100%;
+  height: 135px;
+  /* width: 100%; */
+  cursor: pointer;
+  border-radius: 5px;
+  /* margin-bottom: var(--page-title-margin-bottom); */
+}
+/* End of addition by Jhamman on 25-09-2024
+Reason - some changes in frontend*/
+
+/* Commentation by Jhamman on 25-09-2024
+Reason - some changes in frontend*/
+/* .itemType {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  height: 130px;
+  width: 135px;
+  background-color: white;
+  position: relative;
+  padding: 5px;
+  border-radius: 10px;
+} */
+/* End of commentation by Jhamman on 25-09-2024
+Reason - some changes in frontend*/
+
+.itemTypeImage {
+  height: 60px;
+  width: 70px;
+  /* height: 50px;
+  width: 50px; */
+  margin-top: 15%;
+  margin-bottom: 5%;
+  border-radius: 10px;
+}
+.itemTypeName {
+  color: white;
+  /* color: black; */
+  font-size: var(--page-subTitle-font-size);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  /* word-break: break-all; */
+  bottom: 10px;
+  padding: 2px;
+  text-align: center;
+}
+/**
+End of code addition by - Ashish Dewangan on 11-08-2024
+Reason - To style item types section
+*/
+
+.dropdownTitle {
+  font-size: var(--page-title-font-size);
+  /* color: var(--page-title-font-color); */
+  color: var(--header-font-color);
+  font-weight: var(--page-title-font-weight);
+  /* text-align: var(--page-title-text-align); */
+  text-align: left;
+  margin-bottom: var(--page-title-margin-bottom);
+}
+
+.dropDownSubContainer:last-of-type .dropdownTitle {
+  margin-bottom: 0px;
+}
+
+/**
+Added by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+
+.whyUsSection {
+  background-color: white;
+  height: 60vh;
+  /* Modified by - Jhamman on 26-08-2024
+  Reason - expanded the field of this section */
+  /* width: 100%; */
+  margin-left: calc(var(--page-margin-left) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  /* End of modification by - Jhamman on 26-08-2024
+  Reason - expanded the field of this section */
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.whyUsPointersContainer {
+  width: 50%;
+  /* height: 80%; */
+  background-color: white;
+  border-radius: 25px;
+  margin-right: 5%;
+  display: flex;
+  align-content: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.whyUsePointer {
+  /**
+   * Added by - Ashlekh on 16-09-2024
+   * Reason - To style why us pointer (to fix description position)
+   */
+  display: flex;
+  /**
+   * End of code - Ashlekh on 16-09-2024
+   * Reason - To style why us pointer (to fix description position)
+   */
+  flex: 1 1 40%;
+  font-size: 16px;
+  margin: 2%;
+  word-wrap: break-word;
+  word-break: break-all;
+}
+.whyUsePointerIcon {
+  width: 20px;
+  height: 20px;
+  font-size: 16px;
+  margin-right: 10px;
+  /* Added by Jhamman on 04-10-2024
+  Reason - added color in icon*/
+  color: #fbaa19;
+  /* End of addition by Jhamman on 04-10-2024
+  Reason - added color in icon*/
+
+  /* Commented by Jhamman on 18-09-2024
+  Reason - to align image and content of why us*/
+  /**
+   * Added by - Ashlekh on 16-09-2024
+   * Reason - To fix icon position
+   */
+  /* margin-top: 10px; */
+  /**
+   * End of code - Ashlekh on 16-09-2024
+   * Reason - To fix icon position
+   */
+  /* End of commentation by Jhamman on 18-09-2024
+  Reason - to align image and content of why us*/
+}
+
+.whyUseDescription {
+  font-size: var(--page-content-font-size);
+}
+
+/*
+Added by Jhamman on 18-09-2024
+Reason - image and content are not align
+*/
+.whyUseDescription p {
+  font-size: var(--page-content-font-size);
+  margin: 0px;
+}
+/*
+End of addition by Jhamman on 18-09-2024
+Reason - image and content are not align
+*/
+
+/**
+End of code addition by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+
+/**
+ * Added by - Ashlekh on 14-08-2024
+ * Reason - For styling in company group
+ */
+.companyGroup {
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.title {
+  font-size: var(--page-subTitle-font-size);
+  /* font-weight: 600; */
+  font-weight: var(--page-subTitle-font-weight);
+  text-align: center;
+  padding-bottom: 5px;
+}
+.imageContainer {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 35px;
+  row-gap: 20px;
+  justify-content: center;
+  background-color: rgb(236, 244, 244);
+  border-radius: 25px;
+  padding-top: 1.7%;
+  padding-bottom: 1.7%;
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.imageSubContainer {
+}
+.image {
+  height: 250px;
+  width: 250px;
+  /* width: auto; */
+  border: 1px solid gray;
+  border-radius: 20px;
+}
+
+.videoContainer {
+  /* margin-bottom: var(--bottom-margin-between-contents); */
+  /**
+   * Added by - Ashlekh on 07-01-2025
+   * Reason - To add css
+   */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* padding-top: 2%; */
+  padding-top: 10%;
+  /* padding-bottom: 2%; */
+  padding-bottom: 6%;
+  margin-left: calc(var(--page-margin-left) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  /**
+    * End of code - Ashlekh on 07-01-2025
+    * Reason - To add css
+    */
+}
+/**
+ * Added by - Ashlekh on 07-01-2025
+ * Reason - To add css in title of video
+ */
+.videoTitle {
+  /* font-size: var(--page-subTitle-font-size); */
+  font-size: 33px;
+  font-weight: var(--page-subTitle-font-weight);
+  text-align: center;
+  margin-bottom: var(--bottom-margin-between-contents);
+  font-family: var(--home-page-font-family);
+  color: #a63131;
+}
+/**
+ * Added by - Ashlekh on 10-01-2025
+ * Reason - To add css in sub title of video
+ */
+.videoSubTitle {
+  text-align: center;
+  font-size: 24px;
+  font-family: var(--home-page-font-family);
+  padding-bottom: 4.5%;
+}
+/**
+ * End of code - Ashlekh on 10-01-2025
+ * Reason - To add css in sub title of video
+ */
+.videoSubContainer {
+  width: 75%;
+  margin-left: auto;
+  margin-right: auto;
+}
+/**
+  * End of code - Ashlekh on 07-01-2025
+  * Reason - To add css in title of video
+  */
+.video {
+  /* margin-left: 5%; */
+  margin-left: 8%;
+}
+/**
+ * End of code - Ashlekh on 14-08-2024
+ * Reason - For styling in company group
+ */
+
+/**
+  * Added by - Ashlekh on 17-08-2024
+  * Reason - For styling of customer and product section
+  */
+.customerAndProductContainer {
+  display: flex;
+  column-gap: 20px;
+  justify-content: center;
+
+  /* Added by Jhamman on 07-09-2024
+  Reason - Added margin bottom*/
+  margin-bottom: var(--bottom-margin-between-contents);
+  /* End of addition by Jhamman on 07-09-2024
+  Reason - Added margin bottom*/
+}
+.customerAndProductParentContainer {
+}
+.customerAndProductTitle {
+  font-size: var(--page-subTitle-font-size);
+  /* font-weight: 600; */
+  font-weight: var(--page-subTitle-font-weight);
+  text-align: center;
+  /* padding-bottom: 1%; */
+  padding-bottom: 5px;
+  /* Added by Jhamman on 08-09-2024
+  Reason - Added margin bottom*/
+  margin-bottom: var(--page-title-margin-bottom);
+  /* End of addition by Jhamman on 08-09-2024
+  Reason - Added margin bottom*/
+}
+.customerAndProductSubContainer {
+  /* width: 35%; */
+  width: 45%;
+  display: flex;
+  flex-direction: column;
+  row-gap: 10px;
+}
+.customerAndProductImageContainer {
+  width: 100%;
+}
+.homePageImageSlider {
+  /* display: flex;
+  flex-direction: row; */
+}
+.customerAndProductImage {
+  /* height: 250px; */
+  height: 300px;
+  width: 100%;
+  border-radius: 10px;
+}
+.descriptionContainer {
+  word-wrap: break-word;
+  text-align: justify;
+  /* font-size: var(--page-content-font-size); */
+  /* margin-bottom: var(--page-title-margin-bottom); */
+}
+.dropDownContainer {
+  width: 40%;
+}
+.dropDownSubContainer {
+}
+.titleSubContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: var(--page-content-font-size);
+  padding-left: 10px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  cursor: pointer;
+}
+.iconContainer {
+  transition: transform 0.3s ease;
+  margin-right: 2%;
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+}
+.open {
+  transform: rotate(180deg);
+}
+
+.closed {
+  transform: rotate(0deg);
+}
+.dropDownDescriptionContainer {
+  padding-bottom: 1%;
+  padding-left: 1%;
+  padding-right: 1%;
+  display: flex;
+  column-gap: 10px;
+  /* Added by - Ashlekh on 12-09-2024
+  Reason - To display details vertically */
+  flex-direction: column;
+  /* End of code - Ashlekh on 12-09-2024
+  Reason - To display details vertically */
+}
+.dropDownDescriptionImage {
+  /* Added by - Ashlekh on 12-09-2024
+  Reason - To display image in centre */
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 2%;
+  /* End of code - Ashlekh on 12-09-2024
+  Reason - To display image in centre */
+  height: 150px;
+  width: 150px;
+  margin-top: var(--page-title-margin-bottom);
+}
+.dropDownDescription {
+  font-size: var(--page-content-font-size);
+  /* Modification by Jhamman on 11-09-2024
+  Reason - word gap is more*/
+  /* text-align: justify; */
+  text-align: left;
+  /* End of modification by Jhamman on 11-09-2024
+  Reason - word gap is more*/
+}
+.active {
+  /* background-color: #005f99; */
+  background-color: var(--home-page-drop-down-color);
+}
+.inactive {
+  /* background-color: #0190f0; */
+  /* background-color: var(--main-header-background-color); */
+  /* background-image: var(--main-header-background-image); */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-color: var(--home-page-drop-down-color);
+}
+.companyInformationContainer {
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+/**
+   * End of code - Ashlekh on 17-08-2024
+   * Reason - For styling of customer and product section
+   */
+
+/* Added by - Jhamman lal sahu on 30-08-2024
+Reason - to apply css on No Details available*/
+
+.noDetails {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.noDetailText {
+  text-align: center;
+}
+
+/* End of the addition by - Jhamman lal sahu on 30-08-2024
+Reason - to apply css on No Details available*/
+
+/**
+ * Added by - Ashlekh on 13-09-2024
+ * Reason - To style company group banner
+ */
+.companyGroupBannerContainer {
+  /* margin-bottom: var(--bottom-margin-between-contents); */
+  margin-left: calc(var(--page-margin-left) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+}
+.companyGroupBanner {
+  /* height: 30vh; */
+  height: 50vh;
+  width: 100%;
+  /* Added by Jhamman on 28-09-2024
+  Reason - reduce the space that link is taken*/
+  display: "block";
+  vertical-align: top;
+  /* End of addition by Jhamman on 28-09-2024
+  Reason - reduce the space that link is taken*/
+}
+/**
+ * End of code - Ashlekh on 13-09-2024
+ * Reason - To style company group banner
+ */
+/**
+  * Added by - Ashlekh on 08-11-2024
+  * Reason - To style banner image
+  */
+.banner_image {
+  /**
+   * Added by - Ashlekh on 30-12-2024
+   * Reason - To modify margin & width
+   */
+  /* margin-left: calc(var(--page-margin-left) * -1);
+  margin-top: calc(var(--page-padding-top) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right)); */
+  margin-left: 0px;
+  margin-top: 0px;
+  width: 100%;
+  /**
+   * End of code - Ashlekh on 30-12-2024
+   * Reason - To modify margin & width
+   */
+  object-fit: fill;
+  height: var(--banner-height);
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+/**
+ * End of code - Ashlekh on 08-11-2024
+ * Reason - To style banner image
+ */
+/**
+ * Added by - Ashlekh on 08-01-2025
+ * Reason - To add css for HomePageImageAndDescription
+ */
+.homePageImageAndDescriptionContainer {
+  margin-left: calc(var(--page-margin-left) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  /* height: 85vh; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.homePageImageAndDescriptionSubContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2%;
+  padding-top: 3%;
+  padding-bottom: 3%;
+}
+.homePageImage {
+  height: 580px;
+  width: 580px;
+  border-radius: 25px;
+}
+.homePageDescriptionContainer {
+  width: 38%;
+  word-wrap: break-word;
+}
+/**
+ * End of code - Ashlekh on 08-01-2025
+ * Reason - To add css for HomePageImageAndDescription
+ */
+/**
+ * Added by - Ashlekh on 12-04-2025
+ * Reason - To style Marquee Text
+ */
+.marqueeTextContainer {
+  font-size: var(--page-content-font-size);
+  margin-left: calc(var(--page-margin-left) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  padding-top: 5px;
+  padding-bottom: 5px;
+  /* background-color: #fec107; */
+  font-weight: 400;
+  background-color: #fbfc0c;
+}
+/**
+  * End of code - Ashlekh on 12-04-2025
+  * Reason - To style Marquee Text
+  */
+/**
+ * Added by - Ashlekh on 21-04-2025
+ * Reason - To add css for homePageImageAndDescriptionTitle
+ */
+.homePageImageAndDescriptionTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: 500;
+}
+/**
+ * End of code - Ashlekh on 21-04-2025
+ * Reason - To add css for homePageImageAndDescriptionTitle
+ */
+@media screen and (max-width: 1200px) {
+  /**
+Added by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+
+  .whyUsSection {
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+  .whyUsPointersContainer {
+    width: 50%;
+    /* height: 90%; */
+    margin-right: 2%;
+  }
+  .whyUsePointer {
+    flex: 1 1 40%;
+  }
+  /**
+End of code addition by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+  /**
+ * Added by - Ashlekh on 21-08-2024
+ * Reason - To handle position of arrow in youtube
+ */
+  .video {
+    margin-left: 2%;
+  }
+  /**
+* End of code - Ashlekh on 21-08-2024
+* Reason - To handle position of arrow in youtube
+*/
+  /**
+* Added by - Ashlekh on 21-08-2024
+* Reason - To handle We are dedicated to customer section in tab view
+*/
+  .customerAndProductContainer {
+  }
+  /**
+* End of code - Ashlekh on 21-08-2024
+* Reason - To handle We are dedicated to customer section in tab view
+*/
+  /**
+ * Added by - Ashlekh on 11-01-2025
+ * Reason - To handle banner margin (for mobile view banner will not display in header background)
+ */
+  .homePageBannerImageAndVideo {
+    margin-top: calc(var(--page-padding-top) * -1);
+  }
+  /**
+ * End of code - Ashlekh on 11-01-2025
+ * Reason - To handle banner margin (for mobile view banner will not display in header background
+ */
+}
+
+@media screen and (max-width: 940px) {
+  /**
+Added by - Ashish Dewangan on 25-08-2024
+Reason - To style why us section
+*/
+  .whyUsSection {
+    height: fit-content;
+    padding-top: 3%;
+    padding-bottom: 3%;
+  }
+  /**
+End of addition by - Ashish Dewangan on 25-08-2024
+Reason - To style why us section
+*/
+
+  /**
+Added by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+
+  .whyUsPointersContainer {
+    width: 80%;
+    /* height: 90%; */
+
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .whyUsePointer {
+    flex: 1 1 40%;
+  }
+  /**
+End of code addition by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+  /**
+ * Added by - Ashlekh on 21-08-2024
+ * Reason - To handle position of arrow in youtube
+ */
+  .video {
+    /* margin-left: 8%; */
+    margin-left: 4%;
+  }
+  /**
+* End of code - Ashlekh on 21-08-2024
+* Reason - To handle position of arrow in youtube
+*/
+  /**
+ * Added by - Ashlekh on 22-08-2024
+ * Reason - For styling of dropdown
+ */
+  .dropDownContainer {
+  }
+  .dropDownSubContainer {
+  }
+  .dropDownDescriptionContainer {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+  }
+  .dropDownDescriptionImage {
+    height: 120px;
+    width: 120px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  /**
+ * End of code - Ashlekh on 22-08-2024
+ * Reason - For styling of dropdown
+ */
+}
+
+@media screen and (max-width: 720px) {
+  /* Added by Jhamman on 25-09-2024
+Reason - some changes in frontend */
+  .productList {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--bottom-margin-between-contents);
+    width: 120px;
+  }
+
+  .itemType {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    width: 100%;
+    height: 120px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  .itemTypeImage {
+    height: 50px;
+    width: 50px;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    border-radius: 10px;
+  }
+  .itemTypeName {
+    color: white;
+    font-size: var(--page-subTitle-font-size);
+    font-weight: 600;
+    text-overflow: ellipsis;
+    word-wrap: break-word;
+    bottom: 10px;
+    padding: 2px;
+    text-align: center;
+  }
+  /* End of addition by Jhamman on 25-09-2024
+Reason - some changes in frontend*/
+
+  /**
+Added by - Ashish Dewangan on 25-08-2024
+Reason - To style why us section
+*/
+  .whyUsSection {
+    height: fit-content;
+    padding-top: 3%;
+    padding-bottom: 3%;
+  }
+  /**
+Added by - Ashish Dewangan on 25-08-2024
+Reason - To style why us section
+*/
+
+  /**
+Added by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+
+  .whyUsPointersContainer {
+    width: 90%;
+    /* height: 90%; */
+    margin-right: auto;
+    margin-left: auto;
+  }
+  .whyUsePointer {
+    flex: 1 1 50%;
+  }
+  /**
+End of code addition by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+  /**
+ * Added by - Ashlekh on 14-08-2024
+ * Reason - To handle Carousel arrow in responsive
+ */
+  .video {
+    /* margin-left: 9%; */
+    margin-left: 5%;
+  }
+  /**
+ * End of code - Ashlekh on 14-08-2024
+ * Reason - To handle Carousel arrow in responsive
+ */
+  /**
+  * Added by - Ashlekh on 17-08-2024
+  * Reason - For styling of customer and product section
+  */
+  .customerAndProductContainer {
+    display: flex;
+    flex-direction: column;
+  }
+  .customerAndProductSubContainer {
+    width: 100%;
+  }
+  .customerAndProductImage {
+  }
+  .descriptionContainer {
+    margin-bottom: var(--page-title-margin-bottom);
+  }
+  .dropDownContainer {
+    width: 100%;
+  }
+  .dropDownSubContainer {
+  }
+  .titleSubContainer {
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .dropDownDescriptionContainer {
+    padding-bottom: 1%;
+    padding-left: 1%;
+    padding-right: 1%;
+  }
+
+  /**
+   * End of code - Ashlekh on 17-08-2024
+   * Reason - For styling of customer and product section
+   */
+  /**
+    * Added by - Ashlekh on 22-08-2024
+    * Reason - For styling of dropdown (Customer and product)
+    */
+  .dropDownDescriptionImage {
+    height: 120px;
+    width: 160px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .companyInformationImage {
+    height: 30vh;
+  }
+  .companyDescription {
+    width: 80%;
+    border: 1px solid red;
+  }
+  /**
+    * End of code - Ashlekh on 22-08-2024
+    * Reason - For styling of dropdown (Customer and product
+    */
+
+  /**
+     * Added by - Ashlekh on 07-01-2025
+     * Reason - To handle youtube video container in mobile view
+     */
+  .videoSubContainer {
+    width: 100%;
+  }
+  /**
+      * End of code - Ashlekh on 07-01-2025
+      * Reason - To handle youtube video container in mobile view
+      */
+
+  /**
+       * Added by - Ashlekh on 08-01-2025
+       * Reason - To handle home page image and description in mobile view
+       */
+  .homePageImageAndDescriptionContainer {
+    display: flex;
+    flex-direction: column;
+    /* height: 95vh; */
+  }
+  .homePageImageAndDescriptionSubContainer {
+    display: flex;
+    flex-direction: column;
+    padding-top: 6%;
+  }
+  .homePageImage {
+    height: 320px;
+    width: 350px;
+  }
+  .homePageDescriptionContainer {
+    width: 98%;
+    padding-left: 3%;
+    padding-top: 3%;
+  }
+  /**
+       * End of code - Ashlekh on 08-01-2025
+       * Reason - To handle home page image and description in mobile view
+       */
+  .videoSubTitle {
+    padding-bottom: 6%;
+  }
+  .companyGroupBanner {
+    height: 25vh;
+  }
+  .homePageImageAndDescriptionTitle {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 550px) {
+  .productList {
+    width: auto;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  /**
+Added by - Ashish Dewangan on 11-08-2024
+Reason - To style why us section
+*/
+  .whyUsSection {
+    /* height: 80vh; */
+    height: fit-content;
+    padding-top: 3%;
+    padding-bottom: 3%;
+  }
+}
+
+/**
+ * Added by - Ashlekh on 21-08-2024
+ * Reason - For styling of youtube videos in different breakpoints
+ */
+@media screen and (max-width: 600px) {
+  .video {
+    /* margin-left: 25%; */
+    margin-left: 23%;
+  }
+  .companyGroupBanner {
+    height: 20vh;
+  }
+}
+@media screen and (max-width: 500px) {
+  .video {
+    margin-left: 16%;
+  }
+  .companyGroupBanner {
+    height: 20vh;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .video {
+    margin-left: 11.5%;
+  }
+}
+/**
+ * Added by - Ashlekh on 26-08-2024
+ * Reason - To handle position of carousel arrow
+ */
+@media screen and (max-width: 415px) {
+  .video {
+    /* margin-left: 12.6%; */
+    margin-left: 9.9%;
+  }
+  /**
+   * Added by - Ashlekh on 13-09-2024
+   * Reason - To style company group banner in responsive
+   */
+  .companyGroupBanner {
+    height: 20vh;
+  }
+  /**
+   * End of code - Ashlekh on 13-09-2024
+   * Reason - To style company group banner in responsive
+   */
+}
+/**
+ * End of code - Ashlekh on 26-08-2024
+ * Reason - To handle position of carousel arrow
+ */
+/**
+ * Added by - Ashlekh on 26-08-2024
+ * Reason - To style 9M group of company in mobile view
+ */
+@media screen and (max-width: 558px) {
+  .imageContainer {
+    column-gap: 20px;
+    row-gap: 20px;
+  }
+  .image {
+    height: 150px;
+    width: 150px;
+  }
+}
+/**
+ * End of code - Ashlekh on 26-08-2024
+ * Reason - To style 9M group of company in mobile view
+ */
+@media screen and (max-width: 400px) {
+  .video {
+    /* margin-left: 11.5%; */
+    margin-left: 7.5%;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .video {
+    margin-left: 1.5%;
+  }
+}
+/**
+  * End of code - Ashlekh on 21-08-2024
+  * Reason - For styling youtube videos in different breakpoints
+  */

@@ -1,0 +1,330 @@
+/**
+ * Created by - Ashlekh on 09-08-2024
+ * Reason - For styling of Mission Vision
+ */
+
+.mainContainer {
+}
+
+/* Added by Jhamman Lal Sahu on 30-08-2024
+  Reason - to apply css on loader*/
+.loaderContent {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+/* End of addition by Jhamman Lal Sahu on 30-08-2024
+        Reason - to apply css on loader*/
+
+/* Added by Jhamman on 05-10-2024
+        Reason - Added style for heading*/
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+
+  margin-bottom: var(--page-title-margin-bottom);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+.headingImage {
+  height: 60px;
+  width: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.headingTitle {
+  position: relative;
+  left: -40px;
+  z-index: 2;
+}
+
+.title1 {
+  color: white;
+}
+
+.title2 {
+  color: #406eb5;
+}
+/* End of addition by Jhamman on 05-10-2024
+        Reason - Added style for heading*/
+
+.titleContainer {
+  border-radius: 0px 0px 350px 350px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 49%;
+  height: 40vh;
+  /* box-shadow: 0 10px 10px rgba(0, 0, 0, 0.4); */
+  /* border: 3px solid rgba(233, 160, 160, 0.9); */
+  /* border: 3px solid #88DD3A;; */
+  border: 3px solid #4b7bc3;
+}
+.title {
+  /* background-color: rgb(243, 237, 224); */
+  /* background-color: #f0f3f2; */
+  background-color: var(--buttons-background-color); /*279794*/
+  height: 25vh;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* font-size: 30px; */
+  /* font-size: var(--page-title-font-size); */
+  width: 49%;
+  border-radius: 0px 0px 350px 350px;
+  /* box-shadow: 0 10px 10px rgba(0, 0, 0, 0.4); */
+  /* border: 2px solid rgba(0, 0, 0, 0.5); */
+  /* border: 2px solid #f7ffff; */
+  border: 2px solid #4b7bc3;
+
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  color: white;
+  text-align: var(--page-title-text-align);
+}
+.verticalLine {
+  display: flex;
+  justify-content: center;
+}
+.line {
+  /* border-left: 2px solid rgb(0, 0, 0, 0.6); */
+  /* border-left: 2px solid #2daae1; */
+  border-left: 2px solid #4b7bc3;
+  height: 14.9vh;
+}
+.container {
+  display: flex;
+  justify-content: center;
+  column-gap: 4%;
+}
+.subContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* height: 418px; */
+  width: 230px;
+  margin-top: -4%;
+  /* border: 1px solid red;
+  animation: pendulum 2s ease-in-out infinite; 
+  transform-origin: top center;
+  animation-play-state: running; */
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+/* .subContainer:hover {
+  animation-play-state: paused;
+} */
+/* @keyframes pendulum {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(15deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+  75% {
+    transform: rotate(-15deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+} */
+.line2 {
+  /* border-left: 2px solid rgb(0, 0, 0, 0.5); */
+  /* border-left: 2px solid #2daae1; */
+  border-left: 2px solid #4b7bc3;
+  height: 70px;
+}
+.iconContainer {
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+}
+.icon {
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  border: 1px solid black;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+.titleContainer2 {
+  /* Code changed by - Ashlekh on 05-09-2024
+  Reason - To apply global font size */
+  font-weight: 500;
+  /* font-size: 19px; */
+  font-size: var(--page-subtitle-font-size);
+  /* End of code - Ashlekh on 05-09-2024
+  Reason - To apply global font size */
+  /* background-color: rgb(238, 241, 241); */
+  /* background-color: white; */
+  /* background-color: #c0eda6; */
+  background-color: var(--buttons-background-color);
+  color: white;
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-radius: 10px 10px 10px 10px;
+  min-height: 25px;
+  /* Added by - Ashlekh on 05-09-2024
+  Reason - To add min-width (if no content is not displayed) */
+  min-width: 25%;
+  /* border: 1px solid #ddd7d0; */
+  /* border: 1px solid #2daae1; */
+  border: 1px solid #4b7bc3;
+  /* End of code - Ashlekh on 05-09-2024
+  Reason - To add min-width (if not content is not displayed) */
+  text-align: center;
+}
+.descriptionContainer {
+  /* Code changed by - Ashlekh on 05-09-2024
+  Reason - To apply global font size */
+  /* font-size: 14px; */
+  font-size: var(--page-content-font-size);
+  /* End of code - Ashlekh on 05-09-2024
+  Reason - To apply global font size */
+  /* text-align: justify; */
+  text-align: center;
+  /* background-color: rgb(244, 248, 248); */
+  /* background-color: #eff2ef; */
+  /* background-color: #FBAA19; */
+  background-color: #4b7bc3;
+  /* background-image: var(--main-header-background-image); */
+  /* background-image: var(--main-header-background-image); */
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* color: black; */
+  color: white;
+  padding-left: 6%;
+  padding-top: 10%;
+  padding-bottom: 4%;
+  padding-right: 6%;
+  border-radius: 15px 15px 15px 15px;
+  min-height: 190px;
+  /* Added by - Ashlekh on 05-09-2024
+  Reason - To add min-width (if no content is not displayed) */
+  min-width: 80%;
+  /* End of code - Ashlekh on 05-09-2024
+  Reason - To add min-width (if not content is not displayed) */
+  /* margin-top: -4%; */
+  border: 1px solid #dce0e1;
+}
+/**
+ * Added by - Ashlekh on 20-08-2024
+ * Reason - To handle in tab view
+ */
+.noDetailsAvailableText {
+  font-size: var(--no-details-available-text-font-size);
+  text-align: var(--no-details-available-text-align);
+}
+@media screen and (max-width: 1200px) {
+  .titleContainer {
+    height: 33vh;
+    width: 65%;
+  }
+  .title {
+    height: 21vh;
+    width: 65%;
+    font-size: 25px;
+  }
+  .line {
+    height: 11.6vh;
+  }
+  .subContainer {
+    /* Commented by Jhamman on 20-09-2024
+    Reason - Circle are not proper align*/
+    /* margin-top: -7%; */
+    /* End of commentation by Jhamman on 20-09-2024
+    Reason - Circle are not proper align*/
+  }
+  .line2 {
+    height: 50px;
+  }
+}
+@media screen and (max-width: 900px) {
+  .titleContainer {
+    height: 33vh;
+    width: 70%;
+  }
+  .title {
+    height: 23vh;
+    width: 70%;
+    font-size: 25px;
+  }
+  .line {
+    height: 9.5vh;
+  }
+  .subContainer {
+    /* Commented by Jhamman on 20-09-2024
+    Reason - Circle are not proper align*/
+    /* margin-top: -10%; */
+    /* End of commentation by Jhamman on 20-09-2024
+    Reason - Circle are not proper align*/
+  }
+  .line2 {
+    height: 50px;
+  }
+}
+/**
+ * End of code - Ashlekh on 20-08-2024
+ * Reason - To handle in tab view
+ */
+
+/*
+ code - Jhamman on 20-09-2024
+ Reason - To handle in tab view
+ */
+@media screen and (max-width: 900px) {
+  .subContainer {
+    margin-top: -7%;
+  }
+}
+/*
+ End of code - Jhamman on 20-09-2024
+ Reason - To handle in tab view
+ */
+
+@media screen and (max-width: 720px) {
+  .titleContainer {
+    height: 25vh;
+    width: 70%;
+  }
+  .title {
+    font-size: 20px;
+    height: 18vh;
+    width: 55%;
+    text-align: center;
+  }
+  .line {
+    height: 7vh;
+  }
+  .container {
+    display: flex;
+    flex-direction: column;
+  }
+  .subContainer {
+    margin-top: 0%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+  }
+
+  /* Added by Jhamman on 21-09-2024
+  Reason - Added margin bottom in secound card*/
+  .subContainer:last-child {
+    margin-bottom: var(--bottom-margin-between-contents);
+  }
+  /* End of addition by Jhamman on 21-09-2024
+  Reason - Added margin bottom in secound card*/
+}

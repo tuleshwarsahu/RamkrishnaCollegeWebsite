@@ -1,0 +1,308 @@
+/* NewProductsDetails.module.css*/
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.subContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  margin-bottom: var(--bottom-margin-between-contents);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+
+/* Added by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+.headingImage {
+  height: 60px;
+  width: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.headingTitle {
+  position: relative;
+  left: -40px;
+  z-index: 2;
+}
+
+.title1 {
+  color: white;
+}
+
+.title2 {
+  color: #406eb5;
+}
+/* End of addition by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+
+/* .productList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--bottom-margin-between-contents);
+  width: 130px;
+} */
+
+.linkContainer {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  /**
+   * Added by - Ashlekh on 23-12-2024
+   * Reason - To hide download button
+   */
+  display: none;
+  /**
+   * End of code - Ashlekh on 23-12-2024
+   * Reason - To hide download button
+   */
+}
+.clickHere {
+  text-decoration: none;
+  color: var(--buttons-title-background-color);
+  font-size: 12px;
+  font-weight: var(--page-content-font-weight);
+}
+
+.itemsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  /* gap: 3%; */
+  column-gap: 15px;
+  /* justify-content: center; */
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.productList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--bottom-margin-between-contents);
+  /* width: 130px; */
+  width: 130px;
+  /* height: 145px; */
+}
+
+.itemTypeContainer {
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 4%;
+  /* padding: 12px 12px; */
+  font-size: 15px;
+  color: white;
+  /* word-wrap: break-word; */
+  /* width: 90px; */
+  /* width: 145px; */
+  /* height: 90px; */
+  /* height: 90px; */
+  width: 100%;
+  height: 135px;
+  cursor: pointer;
+  /* border-radius: 10px; */
+  border-radius: 5px;
+  margin-bottom: var(--page-title-margin-bottom);
+}
+
+.images {
+  height: 50px;
+  width: 50px;
+  margin-top: 15%;
+  margin-bottom: 5%;
+  border-radius: 10px;
+}
+
+.itemTypeText {
+  color: white;
+  font-size: var(--page-subTitle-font-size);
+  font-weight: 600;
+  text-overflow: ellipsis;
+  word-wrap: break-word;
+  /* word-break: break-all; */
+  bottom: 10px;
+  padding: 2px;
+  text-align: center;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.noDetails {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.noDetailText {
+  text-align: center;
+}
+
+/* Added by Jhamman on 22-09-2024
+Reason - Added css for button*/
+.linkButton {
+  display: flex;
+  background-color: var(--buttons-background-color);
+  border-radius: 8px;
+  padding: 5px;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.linkButton:hover {
+  background-color: var(--buttons-background-color-hover);
+}
+
+.linkButton:hover .clickHere {
+  color: var(--buttons-title-background-color-hover);
+}
+/* End of addtion by Jhamman on 22-09-2024
+Reason - Added css for button*/
+
+.downloadButton{
+  margin-left: 5px;
+  color: var(--buttons-title-background-color);
+  font-size: 13px;
+}
+
+.linkButton:hover .downloadButton{
+  color: var(--buttons-title-background-color-hover);
+}
+
+/**
+ * Added by - Ashlekh on 24-12-2024
+ * Reason - To apply css in product image and description
+ */
+.productImageAndDescriptionContainer{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  /* row-gap: 25px;
+  column-gap: 25px; */
+  row-gap: 35px;
+  column-gap: 35px;
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.productImageAndDescriptionSubContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* width: 16%; */
+  width: 23%;
+  border: 1px solid gray;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  background-color: #f8f9fa;
+  /* height: 250px; */
+  height: 370px;
+}
+.productImage{
+  margin-top: 4%;
+  /* height: 100px; */
+  height: 150px;
+  /* width: 45%; */
+  width: 85%;
+  border: 1px solid black;
+  border-radius: 20px;
+}
+.productDescription{
+  word-wrap: break-word;
+  padding-left: 4%;
+  padding-right: 4%;
+  /* height: 125px; */
+  min-height: 165px;
+  font-size: var(--page-content-font-size);
+}
+.readMoreButton{
+  font-size: var(--page-content-font-size);
+  background-color: var(--buttons-background-color);
+  padding: 7px 15px;
+  border-radius: 10px 10px 10px 10px;
+  cursor: pointer;
+  margin-bottom: 3%;
+}
+/**
+ * End of code - Ashlekh on 24-12-2024
+ * Reason - To apply css in product image and description
+ */
+ .popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.popupContainer {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 80%;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  overflow-y: auto;
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+.popupImage {
+  width: 90%;
+  height: 300px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.popupDescription {
+  text-align: justify;
+}
+/**
+ * Added by - Ashlekh on 24-12-2024
+ * Reason - To apply css for mobile view
+ */
+ @media screen and (max-width: 720px) {
+  .productImageAndDescriptionContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .productImageAndDescriptionSubContainer{
+    width: 69%;
+  }
+  .popupImage{
+    height: 180px;
+  }
+ }
+/**
+ * End of code - Ashlekh on 24-12-2024
+ * Reason - To apply css for mobile view
+ */

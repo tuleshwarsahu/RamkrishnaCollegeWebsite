@@ -1,0 +1,159 @@
+/* PopupEvent.module.css */
+
+.popupContainer {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.uITitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  color: var(--page-title-font-color);
+  text-align: var(--page-title-text-align);
+  margin-bottom: var(--page-title-margin-bottom);
+}
+
+/* Added by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  margin-bottom: var(--bottom-margin-between-contents);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+
+.headingImage {
+  height: 60px;
+  width: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.headingTitle {
+  position: relative;
+  left: -40px;
+  z-index: 2;
+}
+
+.title1 {
+  color: white;
+}
+
+.title2 {
+  color: #406eb5;
+}
+/* End of addition by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+
+/* .popupCards {
+    position: relative;
+    background-color: #fff;
+    padding: 15px;
+    border-width: 1px;
+    height: auto;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+    display: flex;
+    flex-direction: column;
+  } */
+
+.popupImageField {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.popupImageField img {
+  width: 100%;
+  display: block;
+}
+
+.popupImages {
+  height: auto;
+  width: 300px;
+  display: block;
+  margin: 20px;
+  margin-top: 0px;
+}
+
+.popupImage {
+  height: 100%;
+  width: 100%;
+}
+
+.popupTitle {
+  font-size: var(--page-subTitle-font-size);
+  margin-bottom: var(--page-title-margin-bottom);
+  color: var(--page-title-font-color);
+  font-weight: 500;
+}
+
+.popupDescription {
+  font-size: var(--page-content-font-size);
+  font-weight: var(--page-content-font-weight);
+  color: var(--page-content-font-color);
+  margin-bottom: var(--bottom-margin-between-contents);
+  text-align: var(--page-content-text-align);
+  /* text-align: left; */
+}
+
+.popupDescription p {
+  margin: 0px;
+}
+
+/* Commented by Jhamman on 27-09-2024
+Reason - removed cancel field*/
+
+/* .cancelField {
+  margin-top: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.cancelButton {
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  width: 100%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  background-color: var(--button2-background-color);
+}
+
+.cancelButton:hover {
+  background-color: #f0f0f0;
+}
+
+.cancelButton:hover .cancelText {
+  color: black;
+}
+
+.cancelText {
+  text-align: center;
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  margin: 0;
+  color: white;
+} */
+
+/* Commented by Jhamman on 27-09-2024
+Reason - removed cancel field*/
+
+.noDetails {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.noDetailText {
+  text-align: center;
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+}

@@ -1,0 +1,38 @@
+/* PrivacyPolicy.module.css */
+
+/* Added by Jhamman Lal Sahu on 17-08-2024
+  Reason - to apply css on PrivacyPolicy.jsx*/
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.subContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.title_field {
+  margin-bottom: var(--page-title-margin-bottom);
+}
+
+.title {
+  font-size: var(--page-title-font-size);
+  color: var(--page-title-font-color);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+}
+
+.description_field {
+  font-size: var(--page-content-font-size);
+  font-weight: var(--page-content-font-weight);
+  margin-bottom: var(--page-title-margin-bottom);
+  text-align: justify;
+}
+
+@media screen and (max-width: 720px) {
+}
+
+/* End of addition by Jhamman Lal Sahu on 17-08-2024
+    Reason - to apply css on PrivacyPolicy.jsx*/

@@ -1,0 +1,147 @@
+/**
+ * Created by - Ashlekh on 31-03-2025
+ * Reason - To style Alumni Registration page
+ */
+
+ .pageTitle {
+    font-size: var(--page-title-font-size);
+    font-weight: var(--page-title-font-weight);
+    text-align: var(--page-title-text-align);
+    margin-bottom: var(--page-title-margin-bottom);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+  }
+  
+.bannerImage {
+    margin-left: calc(var(--page-margin-left) * -1);
+    /* margin-top: calc(-15px - calc(var(--top-header-height) + var(--main-header-height))); */
+    width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+    margin-bottom: var(--bottom-margin-between-contents);
+  }
+  .image {
+    width: 100%;
+    height: var(--banner-height);
+  }
+  
+  .description {
+    /* font-size: var(--page-content-font-size); */
+    margin-bottom: var(--bottom-margin-between-contents);
+    word-wrap: break-word;
+    color: var(--page-content-font-color);
+    font-weight: var(--page-content-font-weight);
+    text-align: var(--page-content-text-align);
+  }
+  /************/
+  /* .firstRowContainer{
+    display: flex;
+    flex-direction: row;
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .firstInputField{
+    width: 50%;
+  }
+  .labelContainer{
+    font-size: var(--form-label-font-size);
+    padding-bottom: 4px;
+  }
+  .secondInputField{
+    width: 50%;
+  }
+  .inputHolder{
+    padding-bottom: 10px;
+  }
+  .inputWithError{
+    display: flex;
+    flex-direction: column;
+  }
+  .inputBox{
+    width: 80%;
+    height: 25px;
+  }
+  .validationMsgContainer {
+    font-size: var(--page-validation-font-size);
+    color: red;
+    font-weight: 400;
+  }
+  .secondRowContainer{
+    display: flex;
+    flex-direction: row;
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .thirdRowContainer{
+    display: flex;
+    flex-direction: row;
+    width: 65%;
+    margin-left: auto;
+    margin-right: auto;
+  } */
+  /************/
+  .inputBoxContainer{
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 16px;
+    resize: none;
+    margin-bottom: var(--bottom-margin-between-contents);
+  }
+  .submitButton{
+    margin-left: auto !important;
+    margin-right: auto !important;
+    width: 110px;
+  }
+
+  @media screen and (max-width: 720px) {
+    .bannerImage {
+        margin-left: calc(var(--page-margin-left) * -1);
+        margin-top: calc(var(--page-padding-top) * -1);
+        width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+        padding-top: var(--page-padding-top);
+      }
+    /************/
+    /* .firstRowContainer{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .secondRowContainer{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .thirdRowContainer{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    .firstInputField{
+        width: 100%;
+    }
+    .secondInputField{
+        width: 100%;
+    }
+    .inputBox{
+        width: 98%;
+    } */
+    /************/
+    .inputBoxContainer{
+    }
+    .submitButton{
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+  }

@@ -1,0 +1,58 @@
+/**
+ * Created by - Ashlekh on 17-04-2025
+ * Reason - To add css for Miscellaneous Detail
+ */
+
+.loaderContent {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  margin-bottom: var(--page-title-margin-bottom);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+.noDetailsAvailableText {
+  font-size: var(--no-details-available-text-font-size);
+  text-align: var(--no-details-available-text-align);
+}
+.title {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  margin-bottom: var(--page-title-margin-bottom);
+  text-align: var(--page-title-text-align);
+}
+.miscellaneousImageWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 30px;
+  row-gap: 30px;
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.miscellaneousImageBox {
+  height: 200px;
+  width: 300px;
+  border-radius: 20px;
+}
+.miscellaneousImageBox:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+.miscellaneousImage {
+  height: 200px;
+  width: 300px;
+  border: 1px solid gray;
+  border-radius: 20px;
+}

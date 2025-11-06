@@ -1,0 +1,20 @@
+ERROR 2025-04-09 15:54:02,825 views 1565 relation "ramkrishna_app_footerlink" does not exist
+LINE 1: ...k"."name", "ramkrishna_app_footerlink"."url" FROM "ramkrishn...
+                                                             ^
+
+ERROR 2025-04-09 15:55:42,110 views 1565 relation "ramkrishna_app_footerlink" does not exist
+LINE 1: ...k"."name", "ramkrishna_app_footerlink"."url" FROM "ramkrishn...
+                                                             ^
+
+ERROR 2025-04-09 15:58:01,345 views 1565 relation "ramkrishna_app_footerlink" does not exist
+LINE 1: ...k"."name", "ramkrishna_app_footerlink"."url" FROM "ramkrishn...
+                                                             ^
+
+ERROR 2025-04-09 15:58:32,422 views 1565 relation "ramkrishna_app_footerlink" does not exist
+LINE 1: ...k"."name", "ramkrishna_app_footerlink"."url" FROM "ramkrishn...
+                                                             ^
+
+ERROR 2025-04-09 15:58:40,336 views 1565 relation "ramkrishna_app_footerlink" does not exist
+LINE 1: ...k"."name", "ramkrishna_app_footerlink"."url" FROM "ramkrishn...
+                                                             ^
+

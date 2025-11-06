@@ -1,0 +1,219 @@
+/**
+ * Created by - Ashlekh on 15-03-2025
+ * Reason - To style Management page
+ */
+
+.mainContainer {
+}
+.loaderContent {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+
+.bannerImage {
+  margin-left: calc(var(--page-margin-left) * -1);
+  /* margin-top: calc(-15px - calc(var(--top-header-height) + var(--main-header-height))); */
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.image {
+  width: 100%;
+  height: var(--banner-height);
+}
+
+.description {
+  /* font-size: var(--page-content-font-size); */
+  margin-bottom: var(--bottom-margin-between-contents);
+  word-wrap: break-word;
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+}
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  margin-bottom: var(--page-title-margin-bottom);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+.noDetailsAvailableText {
+  font-size: var(--no-details-available-text-font-size);
+  text-align: var(--no-details-available-text-align);
+}
+.managementPageImageAndDescriptionContainer {
+  margin-left: calc(var(--page-margin-left) * -1);
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  /* height: 85vh; */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.managementPageImageAndDescriptionSubContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2%;
+  padding-top: 3%;
+  padding-bottom: 3%;
+  width: 100%;
+}
+.managementPageImage {
+  height: 250px;
+  width: 250px;
+  border-radius: 25px;
+}
+.managementPageDescriptionContainer {
+  width: 50%;
+  word-wrap: break-word;
+}
+.managementPageDescription {
+  word-wrap: break-word;
+}
+.readMoreContainer{
+  display: flex;
+  justify-content: start;
+  align-items: center;
+}
+.readMore {
+  padding: 5px 10px;
+  background-color: var(--buttons-background-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  width: 9%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.readMore:hover {
+  background-color: var(--buttons-background-color-hover);
+  color: var(--buttons-title-background-color-hover);
+}
+.managementImageAndDescriptionContainer{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.managementImage{
+  width: 50%;
+  height: 200px;
+  border-radius: 10px;
+}
+
+.managementMemberName{
+  font-size: var(--page-title-font-size);
+  font-weight: 500;
+}
+.managementMemberDesignation{
+  /* font-size: var(--page-title-font-size); */
+  font-size: var(--page-subTitle-font-size);
+  font-weight: 500;
+}
+@media screen and (max-width: 1300px) {
+  .readMore{
+    width: 12%;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .readMore{
+    width: 13%;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .readMore{
+    width: 16%;
+  }
+  .managementImage{
+    width: 50%;
+  }
+}
+@media screen and (max-width: 720px) {
+  .bannerImage {
+    margin-left: calc(var(--page-margin-left) * -1);
+    margin-top: calc(var(--page-padding-top) * -1);
+    width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+    padding-top: var(--page-padding-top);
+  }
+  .managementPageImageAndDescriptionContainer {
+    display: flex;
+    flex-direction: column;
+    /* height: 95vh; */
+  }
+  .managementPageImageAndDescriptionSubContainer {
+    display: flex;
+    flex-direction: column;
+    padding-top: 6%;
+  }
+  .managementPageImage {
+    height: 250px;
+    width: 250px;
+  }
+  .managementPageDescriptionContainer {
+    width: 98%;
+    padding-left: 3%;
+    padding-top: 3%;
+  }
+  .readMoreContainer{
+    padding-right: 3%;
+  }
+  .readMore{
+    width: 14%;
+  }
+  .managementImage{
+    width: 50%;
+  }
+}
+
+
+@media screen and (max-width: 600px) {
+  .readMoreContainer{
+    padding-right: 3%;
+  }
+  .readMore{
+    width: 17%;
+  }
+  .managementImage{
+    width: 50%;
+  }
+}
+
+
+@media screen and (max-width: 420px) {
+  .readMoreContainer{
+    padding-right: 3%;
+  }
+  .readMore{
+    width: 20%;
+  }
+  .managementImage{
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .readMore{
+    width: 25%;
+  }
+  .managementImage{
+    width: 100%;
+  }
+}

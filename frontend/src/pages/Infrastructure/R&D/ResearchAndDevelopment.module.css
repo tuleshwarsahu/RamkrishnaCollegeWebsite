@@ -1,0 +1,207 @@
+/* ResearchAndDevelopment.module.css */
+
+/* Added by - Jhamman Lal Sahu on 26-07-2024
+  Reason - to apply css on ResearchAnd Development.jsx*/
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Added by Jhamman Lal Sahu on 30-08-2024
+  Reason - to apply css on loader*/
+.loaderContent {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+/* End of addition by Jhamman Lal Sahu on 30-08-2024
+        Reason - to apply css on loader*/
+
+.banner_video {
+  margin-left: calc(var(--page-margin-left) * -1);
+  /* margin-top: calc(var(--page-padding-top) * -1); */
+  margin-top: calc( -15px - calc( var( --top-header-height ) + var( --main-header-height ) ) );
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  object-fit: fill;
+  height: var(--banner-height);
+  /* Added by - Jhamman lal sahu on 22-08-2024
+  Reason - Added margin bottom */
+  margin-bottom: var(--bottom-margin-between-contents);
+  /* End of addition by - Jhamman lal sahu on 22-08-2024
+  Reason - Added margin bottom */
+}
+
+/* Added by - Jhamman Lal Sahu on 26-07-2024
+  Reason - to apply css on banner image*/
+.banner_image {
+  margin-left: calc(var(--page-margin-left) * -1);
+  /* margin-top: calc(var(--page-padding-top) * -1); */
+  margin-top: calc( -15px - calc( var( --top-header-height ) + var( --main-header-height ) ) );
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  object-fit: fill;
+  height: var(--banner-height);
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+/*End of the addition by - Jhamman lal sahu on 22-08-2024
+Reason - to apply css on banner image */
+
+.subContainer {
+  /* margin-top: 20px; */
+  display: flex;
+  flex-direction: column;
+}
+
+/**
+Added by - Jhamman  on 01-09-2024
+Reason - To style page title
+*/
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  /* Modified by Jhamman on 08-09-2024
+  Reason - changed value*/
+  /* margin-bottom: var(--bottom-margin-between-contents); */
+  margin-bottom: var(--page-title-margin-bottom);
+  /* End of modification by Jhamman on 08-09-2024
+  Reason - changed value*/
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+
+/* Added by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+.headingImage {
+  height: 60px;
+  width: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.headingTitle {
+  position: relative;
+  left: -40px;
+  z-index: 2;
+}
+
+.title1 {
+  color: white;
+}
+
+.title2 {
+  color: #406eb5;
+}
+/* End of addition by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+/**
+End of code addition by - Jhamman  on 01-09-2024
+Reason - To style page title
+*/
+
+/* Added by - Jhamman lal sahu on 18-08-2024
+  Reason - Added css for title and description */
+.titleAndDescription {
+  margin-bottom: var(--bottom-margin-between-contents);
+  font-size: var(--page-content-font-size);
+  /* Added by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  /* End of addition by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+}
+/* End of the addition by - Jhamman lal sahu on 18-08-2024
+    Reason - Added css for title and description */
+
+.titleAndDescription img {
+  height: 50px;
+  width: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+
+/* Added by - Jhamman lal sahu on 22-08-2024
+Reason - to apply css on page content*/
+.pageContent {
+  margin-bottom: var(--bottom-margin-between-contents);
+  /* Added by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  /* End of addition by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+}
+/* End of the addition by - Jhamman lal sahu on 22-08-2024
+Reason - to apply css on page content*/
+
+/* End of addition by Jhamman Lal Sahu on 26-07-2024
+  Reason - to apply css on ResearchAnd Development.jsx*/
+
+/* Added by - Jhamman lal sahu on 22-08-2024
+Reason - to apply css on No Details available*/
+
+.noDetails {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.noDetailsText {
+  text-align: center;
+  /* Added by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  /* End of addition by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+}
+
+/* End of the addition by - Jhamman lal sahu on 22-08-2024
+Reason - to apply css on No Details available*/
+
+/* Added by - Jhamman Lal Sahu on 05-08-2024
+ Reason - to make banner file responsive  */
+
+@media screen and (max-width: 720px) {
+  .banner_video {
+    margin-left: calc(var(--page-margin-left) * -1);
+    margin-top: calc(var(--page-padding-top) * -1);
+    width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+
+    /* Added by Jhamman on 14-09-2024
+    Reason - no need*/
+    /* object-fit: cover;
+    height: 30vh; */
+    /* End of addition by Jhamman on 14-09-2024
+    Reason - no need*/
+  }
+  /**
+   * Code changed by - Ashlekh on 13-01-2025
+   * Reason - To handle banner in mobile view
+   */
+  .banner_image{
+    margin-top: calc(var(--page-padding-top) * -1);
+  }
+  /**
+   * End of code - Ashlekh on 13-01-2025
+   * Reason - To hande banner in mobile view
+   */
+}
+
+/* End of the addition by Jhamman Lal Sahu on 05-08-2024
+Reason - to make banner file responsive  */

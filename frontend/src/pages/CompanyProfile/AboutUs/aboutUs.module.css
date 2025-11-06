@@ -1,0 +1,273 @@
+/**
+ * Created by - Ashlekh on 01-08-2024
+ * Reason - For styling of AboutUs
+ */
+
+.mainContainer {
+}
+
+/* Added by Jhamman Lal Sahu on 30-08-2024
+  Reason - to apply css on loader*/
+.loaderContent {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+/* End of addition by Jhamman Lal Sahu on 30-08-2024
+        Reason - to apply css on loader*/
+.bannerImage {
+  margin-left: calc(var(--page-margin-left) * -1);
+  /* margin-top: calc(var(--page-padding-top) * -1); */
+  margin-top: calc( -15px - calc( var( --top-header-height ) + var( --main-header-height ) ) );
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.image {
+  width: 100%;
+
+  /* Modified by Jhamman on 15-09-2024
+  Reason - set size global*/
+  /* height: 68vh; */
+  height: var(--banner-height);
+  /* End of modification by Jhamman on 15-09-2024
+  Reason - set size global*/
+}
+.description {
+  font-size: var(--page-content-font-size);
+  margin-bottom: var(--bottom-margin-between-contents);
+  word-wrap: break-word;
+  /* text-align: justify; */
+  /* Added by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  /* End of addition by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+}
+.aboutUsAchievementContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  row-gap: 40px;
+  column-gap: 60px;
+  /* background: #F2F2F2;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  border-radius: 15px; */
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.aboutUsAchievementSubContainer {
+  display: flex;
+  height: 250px;
+  width: 250px;
+  border: 1px solid grey;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  background-color: #f8f9fa;
+}
+.aboutUsAchievementSubContainer:hover {
+  /* transform: scale(1.03); */
+  transform: scale(1.01);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+.subContainer1 {
+  width: 85%;
+  border-radius: 25px 0px 0px 25px;
+}
+.iconContainer {
+  min-height: 80px;
+  padding-left: 18px;
+  padding-top: 18px;
+}
+.titleContainer {
+  padding-left: 6%;
+  word-wrap: break-word;
+  min-height: 25px;
+  font-size: var(--page-subTitle-font-size);
+}
+.descriptionContainer {
+  min-height: 120px;
+  padding-left: 6%;
+  text-align: left;
+  padding-right: 8%;
+  word-wrap: break-word;
+  font-size: var(--page-content-font-size);
+  /* Added by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  /* End of addition by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+}
+.icon {
+  height: 50px;
+  width: 50px;
+  border-radius: 6px;
+  border: 1px solid black;
+}
+.headingContainer {
+  font-size: 15px;
+  font-weight: 500;
+}
+.descriptionContainer {
+  /* font-size: 14px; */
+  font-size: var(--page-content-font-size);
+  /* Added by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  /* End of addition by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+}
+.subContainer2 {
+  width: 15%;
+  border-radius: 0px 25px 25px 0px;
+}
+.serialNo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  height: 80px;
+  color: white;
+  border-radius: 0px 25px 0px 0px;
+}
+.youtubeContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.aboutUsAchievementTitle {
+  font-size: var(--page-subTitle-font-size);
+  font-weight: var(--page-subTitle-font-weight);
+  text-align: center;
+  /* padding-bottom: 5px; */
+  margin-bottom: var(--page-title-margin-bottom);
+}
+.noDetailsAvailableText {
+  font-size: var(--no-details-available-text-font-size);
+  text-align: var(--no-details-available-text-align);
+}
+/**
+ * Added by - Ashlekh on 07-09-2024
+ * Reason - To add page title
+ */
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  /* margin-bottom: var(--bottom-margin-between-contents); */
+  margin-bottom: var(--page-title-margin-bottom);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+
+/* Added by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+.headingImage {
+  height: 60px;
+  width: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.headingTitle {
+  position: relative;
+  left: -40px;
+  z-index: 2;
+}
+
+.title1 {
+  color: white;
+}
+
+.title2 {
+  color: #406eb5;
+}
+/* End of addition by Jhamman on 05-10-2024
+Reason - Added style for heading*/
+/**
+ * End of code - Ashlekh on 07-09-2024
+ * Reason - To add page title
+ */
+@media screen and (max-width: 720px) {
+  .bannerImage {
+    margin-left: calc(var(--page-margin-left) * -1);
+    margin-top: calc(var(--page-padding-top) * -1);
+    width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  }
+  .image {
+    /* Commented by Jhamman on 15-09-2024
+  Reason - set size global*/
+    /* height: 30vh; */
+    /* End of commenetation by Jhamman on 15-09-2024
+  Reason - set size global*/
+  }
+  .aboutUsAchievementContainer {
+    row-gap: 10px;
+    column-gap: 10px;
+  }
+  .aboutUsAchievementSubContainer {
+  }
+  .aboutUsAchievementSubContainer:hover {
+    transform: scale(1);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+  }
+}
+
+@media screen and (max-width: 420px) {
+  /**
+ * Added by - Ashlekh on 06-09-2024
+ * Reason - To style about us achievement in mobile view
+ */
+  .aboutUsAchievementSubContainer {
+    height: 220px;
+    width: 180px;
+    border-radius: 20px;
+  }
+  .iconContainer {
+    min-height: 35px;
+    padding-left: 16px;
+    padding-top: 16px;
+  }
+  .icon {
+    width: 25px;
+    height: 25px;
+  }
+  .serialNo {
+    font-size: 16px;
+    height: 60px;
+  }
+  .titleContainer {
+    font-size: 10px;
+    min-height: 20px;
+    padding-left: 16px;
+    font-weight: 600;
+  }
+  .descriptionContainer {
+    font-size: 11px;
+    min-height: 40px;
+    padding-left: 16px;
+  }
+  .subContainer2 {
+    border-radius: 0px 20px 20px 0px;
+  }
+  .serialNo {
+    border-radius: 0px 20px 0px 0px;
+  }
+  /**
+   * End of code - Ashlekh on 06-09-2024
+   * Reason - To style about us achievement in mobile view
+   */
+}

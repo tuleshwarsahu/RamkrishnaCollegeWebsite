@@ -1,0 +1,61 @@
+/**
+ * Created by - Ashlekh on 12-08-2024
+ * Reason - For styling of Detailed page of Blog
+ */
+
+.pageContainer {
+}
+.title {
+}
+
+.content {
+}
+
+.imageContainer {
+  display: flex;
+  justify-content: center;
+}
+.image {
+  height: 50vh;
+  /* width: 30vw; */
+  border-radius: 15px;
+  margin-bottom: var(--page-title-margin-bottom);
+}
+.blogTitle {
+  word-wrap: break-word;
+  /* font-size: 23px; */
+  /* font-size: var(--page-subTitle-font-size); */
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: center;
+  /* margin-bottom: 30px; */
+  /* margin-bottom: var(--bottom-margin-between-contents); */
+  margin-bottom: var(--page-title-margin-bottom);
+}
+.description {
+  word-wrap: break-word;
+  text-align: justify;
+  /* font-size: 17px; */
+  font-size: var(--page-content-font-size);
+  margin-bottom: var(--bottom-margin-between-contents);
+   /* Added by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+  color: var(--page-content-font-color);
+  font-weight:var(--page-content-font-weight);
+  text-align:var(--page-content-text-align);
+  /* End of addition by - Jhamman lal sahu on 23-09-2024
+  Reason - Added font css */
+}
+
+@media screen and (max-width: 720px) {
+  .content {
+  }
+  .blogDetailsContainer {
+    display: flex;
+    flex-direction: column;
+  }
+  .image {
+    height: 30vh;
+    width: 100%;
+  }
+}

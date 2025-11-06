@@ -1,0 +1,14 @@
+/**
+Created by - Ashish Dewangan on 08-08-2024
+Reason - Added styling for navingation path component
+*/
+.navigationPath {
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.navigationLink {
+  font-size: var(--page-subTitle-font-size);
+  text-decoration: none;
+}
+.navigationLinkText {
+  padding-right: 10px;
+}

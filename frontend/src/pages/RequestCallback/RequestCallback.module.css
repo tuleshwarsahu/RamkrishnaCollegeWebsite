@@ -1,0 +1,399 @@
+/* RequestCallback.module.css */
+
+/* Added by - Jhamman Lal Sahu on 14-08-2024 */
+/* Reason - Make CSS for RequestCallback.jsx */
+
+/*Added by Jhamman lal sahu on 02-09-2024
+Reason - apply css on RequestCallbackButton*/
+
+.buttonContainer {
+  display: flex;
+}
+
+.requestCallbackButton {
+  display: flex;
+  align-items: center;
+  background-color: var(--buttons-background-color);
+  /* border-radius: 5px 0px 0px 5px; */
+  border-radius: 25px 0px 0px 25px;
+  cursor: pointer;
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+  white-space: nowrap;
+  /* width: 40px;
+  height: 35px; */
+  width: 50px;
+  height: 45px;
+  position: fixed;
+  right: 0px;
+  top: 30%;
+  transform: translateY(30%);
+  outline: none;
+  border: none;
+  padding: 0;
+}
+
+.requestCallbackIconField {
+  /* height: var(--page-content-font-size); */
+  /* width: var(--page-content-font-size); */
+  /* height: 35px;
+  width: 35px; */
+  top: 10%;
+  color: var(--buttons-title-background-color);
+  margin-left: 20px;
+  /* align-items: center;
+  justify-content: center; */
+}
+
+.requestCallbackIcon {
+  /* height: var(--page-content-font-size);
+  width: var(--page-content-font-size); */
+  height: 20px;
+  width: 20px;
+  margin-top: 5px;
+}
+
+.requestCallbackText {
+  color: var(--buttons-title-background-color-hover);
+  font-size: var(--page-content-font-size);
+  font-weight: var(--page-subTitle-font-weight);
+  margin-left: 10px;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.requestCallbackButton:hover {
+  /* width: 180px; */
+  width: 200px;
+  background-color: var(--buttons-background-color-hover);
+}
+
+/* Added by Jhamman on 21-09-2024
+Reason - change icon color on hover*/
+.requestCallbackButton:hover .requestCallbackIconField {
+  color: var(--buttons-title-background-color-hover);
+}
+/*End of addition by Jhamman on 21-09-2024
+Reason - change icon color on hover*/
+
+.requestCallbackButton:hover .requestCallbackText {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/*End of the addition by Jhamman lal sahu on 02-09-2024
+Reason - apply css on RequestCallbackButton*/
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.mainContainer {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+}
+
+.model_container {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin: 20px auto;
+  /* border-radius: 8px; */
+  z-index: 2000;
+  width: 90%;
+}
+
+.model_header {
+  display: flex;
+  justify-content: space-between;
+  /* background-image: var(--main-header-background-image); */
+  background-color: var(--request-callback-header-color);
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* background-color: var(--main-header-background-color); */
+  align-items: center;
+  padding: 10px;
+  /* border-bottom: 1px solid rgba(0, 0, 0, 0.1); */
+  /* border-top-left-radius: 8px; */
+  /* border-top-right-radius: 8px; */
+}
+
+.model_heading {
+  font-family: var(--page-content-font-size);
+  color: var(--header-font-color);
+  font-weight: var(--header-font-weight);
+  font-size: 20px;
+}
+
+.close_button_field {
+  cursor: pointer;
+}
+
+.close_button {
+  height: 24px;
+  width: 24px;
+  /* color: var(--buttons-background-color); */
+  color: var(--buttons-title-background-color);
+  transition: color 0.3s ease;
+}
+
+.close_button:hover {
+  /* color: var(--button2-background-color); */
+  color: var(--buttons-title-background-color-hover);
+}
+
+.model_contactContainer {
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+  width: calc(100% - 20px);
+}
+
+.name_email_field {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 10px;
+  width: 100%;
+
+  /* flex-direction: column;
+    gap: 10px; */
+}
+
+.name_container,
+.email_container,
+.country_container,
+.phone_container,
+.message_container {
+  /* flex: 1; */
+  display: flex;
+  flex-direction: column;
+}
+
+.phone_number_and_country_code {
+  display: flex;
+  flex-direction: row;
+  gap: 2%;
+}
+
+.input_field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.inputBox,
+/* Modified by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+/* textarea */
+/* End of modification by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+.message_box {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: var(--form-placeholder-font-size);
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  /* Added by Jhamman on 19-09-2024
+  Reason - font family is different*/
+  font-family: inherit;
+  /* End of addition by Jhamman on 19-09-2024
+  Reason - font family is different*/
+}
+
+.phoneInputBox{
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: var(--form-placeholder-font-size);
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-family: inherit;
+  /* width: 94%; */
+}
+
+
+.inputCountryCode {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: white;
+  font-size: var(--form-placeholder-font-size);
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  font-family: inherit;
+}
+
+.phoneInputBox:focus, .inputCountryCode:focus{
+  border-color: gray;
+}
+
+.countryCodeContainer{
+  display: flex;
+  flex-direction: column;
+  width: 12%;
+}
+.phoneNumberContainer{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.inputBox:focus,
+
+/* Modified by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+/* textarea:focus  */
+/* End of modification by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+.message_box:focus {
+  border-color: gray;
+}
+
+/* Modified by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+/* textarea:focus  */
+/* End of modification by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+.message_box {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.submit_field {
+  display: flex;
+  /* justify-content: flex-start; */
+  justify-content: center;
+  width: 100%;
+}
+
+.submit_button {
+  padding: 10px 50px;
+  margin-bottom: 20px;
+  background-color: var(--buttons-background-color);
+  color: var(--buttons-title-background-color);
+  border: none;
+  border-radius: 4px;
+  font-size: var(--header-font-size);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit_button:hover {
+  background-color: var(--buttons-background-color-hover);
+  color: var(--buttons-title-background-color-hover);
+}
+
+.error_message {
+  color: red;
+  font-size: var(--page-content-font-size);
+  margin-top: 4px;
+}
+
+/* Addition by jhamman on 21-09-2024
+Reason - added font size for placeholder*/
+.inpuBox,
+
+/* Modified by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+/* textarea::placeholder  */
+/* End of modification by Jhamman on 29-09-2024
+Reason - this css applied globaly, so given a name*/
+.message_box::placeholder {
+  font-size: var(--form-placeholder-font-size);
+}
+/* End of addition by jhamman on 21-09-2024
+Reason - added font size for placeholder*/
+
+/* Addition by jhamman on 27-09-2024
+Reason - Added css for max width 800px*/
+@media screen and (max-width: 800px) {
+  .requestCallbackButton {
+    top: 20%;
+    transform: translateY(30%);
+  }
+}
+/* End of addition by jhamman on 27-09-2024
+Reason - Added css for max width 800px*/
+
+@media screen and (max-width: 720px) {
+  .model_container {
+    width: 90%;
+  }
+
+  .model_heading {
+    font-size: 18px;
+  }
+
+  .submit_button {
+    /*Commented by Jhamman on 28-09-2024
+    Reason - reduce the width of button , preeti mam said*/
+    /* width: 100%; */
+    /*End of commentationby Jhamman on 28-09-2024
+    Reason - reduce the width of button , preeti mam said*/
+  }
+
+  .name_email_field {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .input_field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    /* width: 100%; */
+  }
+  .requestCallbackButton {
+    /* top: 23%; */
+    transform: translateY(30%);
+  }
+  .model_container {
+    top: 58%;
+  }
+  .requestCallbackButton {
+  }
+  .requestCallbackButton:hover {
+  }
+  .requestCallbackText {
+  }
+  .countryCodeContainer{
+    /* width: 12%; */
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .countryCodeContainer{
+    width: 15%;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .countryCodeContainer{
+    width: 18%;
+  }
+}
+
+/* End of the addition by - Jhamman Lal Sahu on 14-08-2024 */
+/* Reason - Make CSS for RequestCallback.jsx */

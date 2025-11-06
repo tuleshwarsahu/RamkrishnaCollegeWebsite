@@ -1,0 +1,46 @@
+/**
+* Created by - Ashish Dewangan on 08-07-2024
+* Reason - To have css file for base page
+*/
+.pageFrame {
+  /**
+   * Code changed by - Ashlekh on 17-08-2024
+   * Reason - Change URL for background image
+   */
+  /* background-image: var(--page-background-image); */
+  background-image: var(--page-background-path-image);
+  /**
+   * End of code - Ashlekh on 17-08-2024
+   * Reason - Change URL for background image
+   */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: var(--base-font-family);
+}
+
+.coloredBackground {
+  background-color: var(--page-background-color);
+}
+
+.pageContainer {
+  margin-left: var(--page-margin-left);
+  margin-right: var(--page-margin-right);
+  /* padding-top: var(--page-padding-top); */
+  /* padding-bottom: var(--page-padding-bottom); */
+  margin-top: var(--page-margin-top);
+  margin-bottom: var(--page-margin-bottom);
+  min-height: var(--page-min-height);
+}
+
+/* Added by Jhamman on 27-09-2024
+Reason - remove background image from mobile view*/
+@media screen and (max-width: 720px) {
+  .pageFrame {
+    background-image: none;
+  }
+}
+/*End of addition  by Jhamman on 27-09-2024
+Reason - remove background image from mobile view*/
+

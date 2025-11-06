@@ -1,0 +1,37 @@
+/* TopToPage.module.css */
+
+/*Added by _ jhamman lal sahu on 18-08-2024
+Reason - To add css for TopToPage.jsx*/
+
+.mainContainer {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    /* width: 50px;
+    height: 50px; */
+    width: 40px;
+    height: 40px;
+
+    /* modified by - Jhamman lal sahu on 25-08-2024
+    Reason - Added global background color */
+    /* background-color: #39bd5b; */
+    background-color: var(--buttons-background-color);
+     /* End of the modification by - Jhamman lal sahu on 25-08-2024
+    Reason - Added global background color */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 5px;
+    z-index: 1000;
+  }
+  
+  .icon {
+    color: white;
+    font-size: 24px;
+  }
+
+  /* End of the addition by _ jhamman lal sahu on 18-08-2024
+Reason - To add css for TopToPage.jsx*/
+  

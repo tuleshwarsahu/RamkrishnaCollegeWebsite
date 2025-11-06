@@ -1,0 +1,75 @@
+ /* Commented by Jhamman on 02-09-2024
+ Reason - Combine it with RequestCallback.module.css */
+
+/* RequestCallbackButton.module.css */
+
+/*Added by Jhamman lal sahu on 18-08-2024
+Reason - apply css on RequestCallbackButton.module.css*/
+
+/* .container {
+  display: flex;
+}
+
+.mainContainer {
+  display: flex;
+  align-items: center; */
+
+  /* modified by - Jhamman lal sahu on 25-08-2024
+    Reason - Added global background color */
+  /* background: linear-gradient(90deg, red, orange); */
+  /* background-color: var(--buttons-background-color); */
+  /* End of the modification by - Jhamman lal sahu on 25-08-2024
+    Reason - Added global background color */
+
+  /* border-radius: 5px 0px 0px 5px;
+  cursor: pointer;
+  transition: width 0.3s ease-in-out;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 40px;
+  height: 35px;
+  position: fixed;
+  right: 0px;
+  top: 30%;
+  transform: translateY(-50%);
+  outline: none;
+  border: none;
+  padding: 0;
+} */
+
+/* .requestCallbackIconField {
+  height: var(--page-content-font-size);
+  width: var(--page-content-font-size);
+  margin-left: 10px;
+} */
+
+/* .requestCallbackText { */
+  /* Modified by Jhamman on 01-09-2024
+  Reason - adding color dynamically */
+  /* color: var(--page-content-font-color); */
+  /* color: var(--buttons-title-background-color-hover); */
+  /* End of modification by Jhamman on 01-09-2024
+  Reason - adding color dynamically */
+/* 
+  font-size: var(--page-content-font-size);
+  font-weight: var(--page-subTitle-font-weight);
+  margin-left: 10px;
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+} */
+
+/* .mainContainer:hover {
+  width: 180px;
+} */
+
+/* .mainContainer:hover .requestCallbackText {
+  opacity: 1;
+  transform: translateX(0);
+} */
+
+/*End of the addition by Jhamman lal sahu on 18-08-2024
+Reason - apply css on RequestCallbackButton.module.css*/
+
+ /* Commented by Jhamman on 02-09-2024
+ Reason - Combine it with RequestCallback.module.css */

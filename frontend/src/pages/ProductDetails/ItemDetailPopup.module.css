@@ -1,0 +1,110 @@
+/* // Created by Om Shrivastava on 10-08-2024 */
+
+.popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999999;
+}
+
+.popupContent {
+  background-color: #f6f6f6;
+  padding: 20px;
+  border-radius: 8px;
+  position: relative;
+
+  /**
+  Modified by - Ashish Dewangan on 23-08-2024
+  Reason - To manage popup width
+  */
+  /* width: 70%;
+  max-width: 480px; */
+  width: auto;
+  /* Code changed by - Ashlekh on 09-09-2024
+  Reason - To decrease max width */
+  /* max-width: 80vw; */
+  max-width: 40vw;
+  /* min-width: 60vw; */
+  /* End of code - Ashlekh on 09-09-2024
+  Reason - To decrease max width */
+  max-height: 70vh;
+  overflow-y: auto;
+  /**
+  End of modification by - Ashish Dewangan on 23-08-2024
+  Reason - To manage popup width
+  */
+}
+
+.closeButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+}
+.itemName {
+  margin-bottom: 15px;
+  color: #019af3;
+}
+
+.itemDetails .detailRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-family: var(--base-font-family);
+}
+.colon {
+  /* Code changed by - Ashlekh on 09-09-2024
+  Reason - To decrease width */
+  /* width: 5%; */
+  width: 1%;
+  /* End of code - Ashlekh on 09-09-2024
+  Reason - To decrease width */
+}
+.label {
+  font-weight: 500;
+  /* Code changed by - Ashlekh on 09-09-2024
+  Reason - To decrease width */
+  /* width: 35%; */
+  width: 25%;
+  /* End of code - Ashlekh on 09-09-2024
+  Reason - To decrease width */
+}
+
+.value {
+  font-family: var(--base-font-family);
+  width: 55%;
+  /**
+  Added by - Ashish Dewangan on 23-08-2024
+  Reason - To manage text breaking
+  */
+  word-wrap: break-word;
+  word-break: break-all;
+  /**
+  End of code addition by - Ashish Dewangan on 23-08-2024
+  Reason - To manage text breaking
+  */
+}
+
+/**
+  Added by - Ashish Dewangan on 23-08-2024
+  Reason - To manage popup width
+  */
+@media screen and (max-width: 960px) {
+  .popupContent {
+    max-width: 80vw;
+    min-width: 80vw;
+  }
+}
+/**
+  End of code addition by - Ashish Dewangan on 23-08-2024
+  Reason - To manage popup width
+  */

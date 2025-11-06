@@ -1,0 +1,95 @@
+/**
+ * Created by - Ashlekh on 27-03-2025
+ * Reason - To style Miscellaneous page
+ */
+
+ .mainContainer{}
+.loaderContent {
+  font-size: var(--page-content-font-size);
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+}
+
+.bannerImage {
+  margin-left: calc(var(--page-margin-left) * -1);
+  /* margin-top: calc(-15px - calc(var(--top-header-height) + var(--main-header-height))); */
+  width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.image {
+  width: 100%;
+  height: var(--banner-height);
+}
+
+.description {
+  /* font-size: var(--page-content-font-size); */
+  margin-bottom: var(--bottom-margin-between-contents);
+  word-wrap: break-word;
+  color: var(--page-content-font-color);
+  font-weight: var(--page-content-font-weight);
+  text-align: var(--page-content-text-align);
+}
+.pageTitle {
+  font-size: var(--page-title-font-size);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+  margin-bottom: var(--page-title-margin-bottom);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  position: relative;
+}
+.noDetailsAvailableText {
+  font-size: var(--no-details-available-text-font-size);
+  text-align: var(--no-details-available-text-align);
+}
+/**
+ * Added by - Ashlekh on 16-04-2025
+ * Reason - To apply css for miscellaneous title & image
+ */
+.miscellaneousTitle{
+  font-size: var(--page-subTitle-font-size);
+  margin-bottom: var(--page-title-margin-bottom);
+  font-weight: var(--page-title-font-weight);
+  text-align: var(--page-title-text-align);
+}
+.miscellaneousImageContainer{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  column-gap: 30px;
+  row-gap: 30px;
+  margin-bottom: var(--bottom-margin-between-contents);
+}
+.miscellaneousImageSubContainer{
+  height: 200px;
+  width: 300px;
+  border-radius: 20px;
+}
+.miscellaneousImageSubContainer:hover{
+  transform: scale(1.01);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.7);
+}
+.miscellaneousImage{
+  height: 200px;
+  width: 300px;
+  border: 1px solid gray;
+  border-radius: 20px;
+}
+/**
+ * End of code - Ashlekh on 16-04-2025
+ * Reason - To apply css for miscellaneous title & image
+ */
+@media screen and (max-width: 720px) {
+  .bannerImage {
+    margin-left: calc(var(--page-margin-left) * -1);
+    margin-top: calc(var(--page-padding-top) * -1);
+    width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+    padding-top: var(--page-padding-top);
+  }
+}

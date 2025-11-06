@@ -1,0 +1,91 @@
+/**
+ * Created by - Ashlekh on 01-04-2025
+ * Reason - To style Admission Enquiry page
+ */
+
+ .mainContainer{}
+ .loaderContent {
+   font-size: var(--page-content-font-size);
+   color: var(--page-content-font-color);
+   font-weight: var(--page-content-font-weight);
+   text-align: var(--page-content-text-align);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 90vh;
+ }
+ 
+ .bannerImage {
+   margin-left: calc(var(--page-margin-left) * -1);
+   /* margin-top: calc(-15px - calc(var(--top-header-height) + var(--main-header-height))); */
+   width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+   margin-bottom: var(--bottom-margin-between-contents);
+ }
+ .image {
+   width: 100%;
+   height: var(--banner-height);
+ }
+ 
+ .description {
+   /* font-size: var(--page-content-font-size); */
+   margin-bottom: var(--bottom-margin-between-contents);
+   word-wrap: break-word;
+   color: var(--page-content-font-color);
+   font-weight: var(--page-content-font-weight);
+   text-align: var(--page-content-text-align);
+ }
+ .pageTitle {
+   font-size: var(--page-title-font-size);
+   font-weight: var(--page-title-font-weight);
+   text-align: var(--page-title-text-align);
+   margin-bottom: var(--page-title-margin-bottom);
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   position: relative;
+ }
+ .noDetailsAvailableText {
+   font-size: var(--no-details-available-text-font-size);
+   text-align: var(--no-details-available-text-align);
+ }
+ .formTitle{
+    font-size: var(--page-subtitle-font-size);
+    margin-bottom: var(--bottom-margin-between-contents);
+    font-weight: var(--page-subTitle-font-weight);
+    text-align: center;
+ }
+ .formInputContainer{
+    width: 40%;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 16px;
+    resize: none;
+    margin-bottom: var(--bottom-margin-between-contents);
+ }
+ .submitButton{
+    margin-left: auto !important;
+    margin-right: auto !important;
+    width: 110px;
+  }
+ @media screen and (max-width: 720px) {
+   .bannerImage {
+     margin-left: calc(var(--page-margin-left) * -1);
+     margin-top: calc(var(--page-padding-top) * -1);
+     width: calc(100% + var(--page-margin-left) + var(--page-margin-right));
+     padding-top: var(--page-padding-top);
+   }
+   .submitButton{
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+ }
